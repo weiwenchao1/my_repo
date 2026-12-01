@@ -1,0 +1,5 @@
+{
+  "name": "my_repo",
+  "install": "[ ! -d '/agent/repos/my_repo' ] || cd '/agent/repos/my_repo' || exit $?\nnpm ci",
+  "start": "[ ! -d '/agent/repos/my_repo' ] || cd '/agent/repos/my_repo' || exit $?\nexec node server.js"
+}
